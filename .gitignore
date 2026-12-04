@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.db
+*.db-journal
+users.csv
+transactions.csv
+experiment.csv
+__pycache__/
+.ipynb_checkpoints/
